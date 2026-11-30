@@ -14,7 +14,7 @@
     ></script>
   </head>
 
-  <body>
+  <body data-list="bills">
     <header></header>
 
     <main class="main">
@@ -54,11 +54,18 @@
               </button>
             </div>
           </div>
-<div class="card">
-  <div class="card-body">
-    <h3>Bank Balance</h3>
-    <input type="text" id="bank-balance" placeholder="Enter current bank amount" />
-                
+
+          <div class="card">
+            <div class="card-body">
+              <h3>Bank Balance</h3>
+              <input
+                type="text"
+                id="bank-balance"
+                placeholder="Enter current bank amount"
+              />
+              <button py-click="set_balance">Set Balance</button>
+              <p id="balance-left"></p>
+            </div>
           </div>
         </div>
 
@@ -68,6 +75,6 @@
       </div>
     </main>
 
-    <script type="py" src="billing.py"></script>
+    <script type="py" src="budget.py"></script>
   </body>
 </html>
