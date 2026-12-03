@@ -1,49 +1,90 @@
 @charset "utf-8";
 /* CSS Document */
 
+
+.header {
+	height: 80px;
+	background-color: yellow;
+	padding: 20px 0;
+	text-align: center;
+}
+
+.header h2 {
+	justify-content: center;
+	text-align: center;
+	color: red;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Prevents padding from breaking layout widths */
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main, .body-section {
+    flex: 1; /* Forces the body to fill all available space between header and footer */
+}
+
+
 .buttons {
-  color: white;
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  overflow: hidden;
-  text-align: center;
-  border-bottom: 3px solid black;
+	color: white;
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	text-align: center;
+	bottom-border: 3px solid black;
 }
 
 .buttons li a {
-  display: block;
-  color: Blue;
-  text-align: center;
-  padding: 15px 20px;
-  text-decoration: none;
-  transition: 0.2s;
+	display: block;
+	color: Blue;
+	text-align: center;
+	padding: 15px 20px;
+	text-decoration: none;
+	transition: 0.2s;
 }
 
 .buttons li a:hover {
-  background-color: black;
-  color: white;
-  transition: background-color 0.6s ease;
+	background-color: yellow;
+	color: red;
+	transition: background-color 0.3s ease;
 }
 
+
 .container h3 {
-  text-align: center;
-  align-content: center;
-  margin: 10px;
-  padding: 10px;
+	text-align: center;
+	align-content: center;
+	margin: 10px;
+	padding: 10px;
+	font-size: 25px
 }
 
 .container p {
-  margin: 20px;
-  text-align: center;
+	padding: 5px;
+	margin: 10px;
+	text-align: center;
+	font-size: 20px
+	
 }
 
-.card-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  justify-content: center;
-  margin-top: 25px;
+.card-grid{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	justify-content: center;
+	margin-top: 25px;
 }
 
 /* Container Layout */
@@ -52,16 +93,13 @@
   gap: 20px;
   justify-content: center;
   padding: 40px;
-  font-family:
-    Aharoni,
-    Congenial Light,
-    Tenorite,
-    Calibri;
+  font-family: Aharoni, Congenial Light, Tenorite, Calibri;
 }
+ 
 
 /* Card Base */
 .card {
-  background-color: lightgreen;
+  background-color: deepskyblue;
   border-radius: 12px;
   width: 310px;
   display: flex;
@@ -96,7 +134,7 @@
   color: #1a1a1a;
   line-height: 1.4;
   margin: 0 0 10px 0;
-  text-align: center;
+  text-align: center; 
 }
 
 .card-description {
@@ -107,64 +145,79 @@
   text-align: justify; /* Cleans up line wrap spacing */
 }
 
-.rem {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  justify-content: center;
-  margin-top: 25px;
+.rem-container{
+display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	justify-content: center;
+	margin-top: 25px;
+	padding-bottom: 50px;
 }
 
-.rem h3 {
-  text-align: center;
-  align-content: center;
-  margin: 10px;
-  padding: 10px;
+.rem-container h3 {
+	text-align: center;
+	align-content: center;
+	margin: 10px;
+	padding: 10px;
+	font-size: 25px;
 }
 
-.rem p {
-  margin: 20px;
-  text-align: center;
+.rem-container p {
+	margin: 20px;
+	text-align: center;
+	font-size: 20px;
+	
 }
+.Dash-Button{
+	text-align: center;
+	padding-top: 15px
+}
+ 
 
 /* Card Base */
 .total {
-  background-color: lightgreen;
-  border-radius: 12px;
-  width: 310px;
-  align-content: center;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden; /* Ensures image corners matches the card border radius */
+	background-color: deepskyblue;
+	border-radius: 12px;
+ 	width: 950px;
+	height: 158px;
+	align-content: center;
+	display: flex;
+	flex-direction: column;
+	overflow: hidden; /* Ensures image corners matches the card border radius */
 }
 
-.card-body {
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+/* Footer Page Content */
+.footer {
+	color: white;
+	background-color: #6B0406;
+	text-align: center;
+	padding: 20px;
 }
 
-.card-body input {
-  padding: 8px;
-  border: 1px solid #555555;
-  border-radius: 6px;
+/* Footer Navagation */
+.footer-nav {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	text-align: center;
 }
 
-.card-body button {
-  padding: 8px;
-  border: none;
-  border-radius: 6px;
-  background-color: black;
-  color: white;
-  cursor: pointer;
+.footer-nav li { 
+	display: inline-block; 
 }
 
-.console {
-  margin: 0;
-  text-align: left;
-  white-space: pre-wrap;
-  max-height: 300px;
-  overflow-y: auto;
-  font-size: 0.9rem;
+.footer-nav li a {
+	border-radius: 12px;
+	display: block;
+	color: white;
+	text-align: center;
+	padding: 15px 20px;
+	text-decoration: none;
+	transition: 0.3s;
+}
+
+.footer-nav li a:hover {
+	background-color: #005AD5;
+	color: white;
+	transition: background-color 0.4s ease;
 }
